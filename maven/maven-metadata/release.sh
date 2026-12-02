@@ -191,7 +191,7 @@ fi
 
 # Create the command
 CMD=("${MVN}" clean release:clean release:prepare release:perform)
-CMD+=("-Dmaven.repo.local=${LOCAL_REPO}")
+# CMD+=("-Dmaven.repo.local=${LOCAL_REPO}")
 CMD+=("-DdevelopmentVersion=${DEVEL_VERSION}")
 CMD+=("-DreleaseVersion=${RELEASE_VERSION}")
 CMD+=("-Dtag=${TAG_NAME}")
