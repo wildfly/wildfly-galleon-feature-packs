@@ -47,7 +47,7 @@
       </developer>
     </developers>
     <properties>
-        <version.org.wildfly.glow>2.0.0.Beta2</version.org.wildfly.glow>
+        <version.org.wildfly.glow>2.2.1.Final</version.org.wildfly.glow>
         <wildfly.repo.scm.connection>git@github.com:wildfly/wildfly-galleon-feature-packs.git</wildfly.repo.scm.connection>
         <wildfly.repo.scm.url>https://github.com/wildfly/wildfly-galleon-feature-packs</wildfly.repo.scm.url>
     </properties>
